@@ -28,7 +28,7 @@ I am a civil engineering student at the Pontificia Universidad Católica del Ecu
     <td>Desktop software for designing cantilever retaining walls under AASHTO LRFD (2024): loads, stability checks, reinforced concrete design, rebar drawing and PDF calculation report.</td>
     <td>Structural and Geotechnical Engineering</td>
     <td>Gissela Toapanta</td>
-    <td><a href="https://github.com/MiguelRivera94">Eng. Miguel Rivera</a></td>
+    <td><a href="https://github.com/MiguelRivera94">Msc. Eng. Miguel Rivera</a></td>
   </tr>
 </table>
 
